@@ -10,9 +10,6 @@ Diferent algorithms from the book clrs , "Introduction to Algorithms"
   Implemantation with an example for the graph
 
 
-     >(r)------(s)     (t)---(u)  
-     > |        |     / |   / |  
-     > |        |   /   | /   |  
-     >(v)      (w)/----(x)---(y)  
+  ![Graph image example](https://github.com/joseluisgalaviz/clrs_ruby_algorithms/blob/master/grp_01.png)
 
 
