@@ -10,9 +10,9 @@ Diferent algorithms from the book clrs , "Introduction to Algorithms"
   Implemantation with an example for the graph
 
 
-    `(r)------(s)     (t)---(u)  
+     (r)------(s)     (t)---(u)  
       |        |     / |   / |  
       |        |   /   | /   |  
-     (v)      (w)/----(x)---(y)`  
+     (v)      (w)/----(x)---(y)  
 
 
