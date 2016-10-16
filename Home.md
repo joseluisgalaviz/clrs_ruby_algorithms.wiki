@@ -8,7 +8,14 @@ Diferent algorithms from the book clrs , "Introduction to Algorithms"
 
 * **Breadth-First-Search**
   Implemantation with an example for the graph
+
+
    (r)------(s)     (t)---(u)
+
     |        |     / |   / |
+
     |        |   /   | /   |
+
    (v)      (w)/----(x)---(y)  
+
+
